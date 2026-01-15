@@ -7,7 +7,7 @@
     "@yarnpkg/libui": "workspace:^2.1.0",
     "algoliasearch": "^4.2.0",
     "clipanion": "^2.6.2",
-    "diff": "^4.0.1",
+    "diff": "^8.0.3",
     "ink": "^3.0.7",
     "ink-text-input": "^4.0.1",
     "react": "^16.13.1",
